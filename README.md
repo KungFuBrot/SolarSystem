@@ -1,26 +1,26 @@
-# SolarSystem – Unser Sonnensystem 🪐
+# SolarSystem – our solar system 🪐
 
-Eine interaktive Website, mit der Kinder das Sonnensystem und was dahinter kommt entdecken.
+An interactive website that lets children discover the solar system and what lies beyond it. The site itself is in German.
 
-**[Im Browser öffnen](https://kungfubrot.github.io/SolarSystem/)** · oder lokal `index.html` öffnen, es wird nichts installiert.
+**[Open in the browser](https://kungfubrot.github.io/SolarSystem/)** · or open `index.html` locally, nothing needs to be installed.
 
-## Was man machen kann
+## What you can do
 
-- **Planeten und Monde anklicken:** Eine kleine 🚀 Rakete fliegt hin und landet (über Gasplaneten schwebt sie). Dann erscheint eine Karte mit kindgerechten Fakten, „Wusstest du?“ und einem Größenvergleich, auf Wunsch 🔊 vorgelesen.
-- **Die Erde** als drehender Globus mit Kontinenten, Wolken und bekannten Orten.
-- **Mehr entdecken:** 15 Monde, Zwergplaneten, der Halleysche Komet, Voyager 1, die ISS.
-- **Hinauszoomen** bis zu den Nachbarsternen und zur Milchstraße, das Ganze lässt sich kippen und drehen.
-- **Echte Zeit:** Alle Körper stehen dort, wo sie am angezeigten Datum wirklich sind (Bahndaten nach NASA/JPL). Ein Kalender springt zu jedem Tag zwischen den Jahren 1000 und 3000, die Zeit lässt sich vor- und zurückspulen.
-- **📏 Größen:** alle Planeten im echten Größenverhältnis neben der Sonne.
+- **Tap planets and moons:** a small 🚀 rocket flies there and lands (over gas planets it hovers). Then a card appears with child-friendly facts, a "Did you know?" and a size comparison, read aloud on request 🔊.
+- **Earth** as a rotating globe with continents, clouds and well-known places.
+- **Discover more:** 15 moons, dwarf planets, Halley's Comet, Voyager 1, the ISS.
+- **Zoom out** to the neighbouring stars and the Milky Way; the view can be tilted and rotated.
+- **Real time:** every body is where it actually is on the date shown (orbital data from NASA/JPL). A calendar jumps to any day between the years 1000 and 3000, and time can be run forwards and backwards.
+- **📏 Sizes:** all planets at their true relative size next to the Sun.
 
-Bedienung mit Maus, Fingern oder Tastatur (`+`/`−` zoomen, Pfeiltasten kippen, Leertaste Pause, `Esc` zurück).
+Control with mouse, fingers or keyboard (`+`/`−` zoom, arrow keys tilt, space pauses, `Esc` goes back).
 
-## Dateien
+## Files
 
-| Datei | Inhalt |
+| File | Content |
 |---|---|
-| `index.html`, `style.css` | Seitenaufbau und Aussehen |
-| `js/data.js` | Texte und Zahlen zu allen Himmelskörpern |
-| `js/earth.js` | Umrisse der Kontinente und Orte auf der Erde |
-| `js/space.js` | Nachbarsterne und Milchstraße |
-| `js/app.js` | Zeichnen, 3D-Ansicht, Zoom, Rakete, Bedienung |
+| `index.html`, `style.css` | Page structure and appearance |
+| `js/data.js` | Text and figures for all celestial bodies |
+| `js/earth.js` | Continent outlines and places on Earth |
+| `js/space.js` | Neighbouring stars and Milky Way |
+| `js/app.js` | Drawing, 3D view, zoom, rocket, controls |
