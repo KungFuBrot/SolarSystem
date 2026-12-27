@@ -15,12 +15,6 @@ An interactive website that lets children discover the solar system and what lie
 
 Control with mouse, fingers or keyboard (`+`/`−` zoom, arrow keys tilt, space pauses, `Esc` goes back).
 
-## Files
+## For developers
 
-| File | Content |
-|---|---|
-| `index.html`, `style.css` | Page structure and appearance |
-| `js/data.js` | Text and figures for all celestial bodies |
-| `js/earth.js` | Continent outlines and places on Earth |
-| `js/space.js` | Neighbouring stars and Milky Way |
-| `js/app.js` | Drawing, 3D view, zoom, rocket, controls |
+Plain HTML, CSS and JavaScript. Files and rules: [AGENTS.md](AGENTS.md). What it is meant to be: [docs/SPEC.md](docs/SPEC.md).
